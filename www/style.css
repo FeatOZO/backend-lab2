@@ -1,0 +1,277 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1f2937;
+}
+
+.container {
+    width: min(1100px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.site-header {
+    background: linear-gradient(135deg, #1d4ed8, #0f172a);
+    color: #ffffff;
+    padding: 32px 0 24px;
+}
+
+.site-header h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+}
+
+.subtitle {
+    margin: 0;
+    color: #dbeafe;
+}
+
+.main-nav {
+    background: #ffffff;
+    border-bottom: 1px solid #dbe3ea;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+
+.nav-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 0;
+}
+
+.main-nav a,
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+main.container {
+    padding: 30px 0 40px;
+}
+
+.hero-card,
+.card,
+.form-card,
+.result-box,
+.product-card,
+.comment-card,
+.alert,
+.gallery-card,
+.result-card,
+.info-table,
+.comments-section,
+.student-list li {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.hero-card,
+.form-card,
+.result-box,
+.product-card,
+.comments-section {
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.feature-list {
+    margin: 16px 0 0;
+    padding-left: 20px;
+    line-height: 1.7;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    padding: 22px;
+}
+
+.btn,
+button {
+    display: inline-block;
+    padding: 12px 18px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover,
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.form-card {
+    display: grid;
+    gap: 12px;
+    max-width: 720px;
+}
+
+.inline-form {
+    grid-template-columns: auto 180px auto;
+    align-items: center;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.gallery-card {
+    overflow: hidden;
+    padding: 0;
+}
+
+.gallery-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gallery-card figcaption {
+    padding: 14px 16px;
+}
+
+.math-list {
+    margin: 0;
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+.info-table th,
+.info-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.info-table th {
+    background: #eff6ff;
+}
+
+.student-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.student-list li {
+    padding: 16px 18px;
+    border-left: 5px solid #2563eb;
+}
+
+.result-card {
+    margin-top: 20px;
+    padding: 22px;
+    color: #ffffff;
+    max-width: 520px;
+}
+
+.comment-card {
+    padding: 18px 20px;
+    margin-top: 16px;
+}
+
+.comment-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #475569;
+    font-size: 14px;
+}
+
+.alert {
+    padding: 16px 18px;
+    margin-bottom: 18px;
+}
+
+.alert.success {
+    border-left: 5px solid #16a34a;
+}
+
+.alert.error {
+    border-left: 5px solid #dc2626;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.status.active {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status.banned {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status.unknown {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.note,
+.hint {
+    color: #64748b;
+}
+
+.danger {
+    color: #dc2626;
+}
+
+.site-footer {
+    padding: 20px 0 30px;
+    color: #64748b;
+}
+
+code {
+    background: #eff6ff;
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+@media (max-width: 700px) {
+    .inline-form {
+        grid-template-columns: 1fr;
+    }
+
+    .comment-head {
+        flex-direction: column;
+    }
+}
